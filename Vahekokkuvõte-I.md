@@ -14,7 +14,7 @@
 * Uut liiget sisestades lisatakse andmebaasi uus liige. - Martin 05.02.2018
 # Raport iga liikme tehtud tööde kohta alates aine algusest
 ## Krõõt 
-Projekti idee ja osade välja mõtlemine, plaani koostamine; keskkonna ülesseadmine ja vajalike komponentide installimine; andmebaasi struktuuri läbimõtlemine; klassid anmdebaasi loomiseks ja algeline funktsionaalsus neile; esimese vahekokkuvõte vormistamine
+Projekti idee ja osade välja mõtlemine, plaani koostamine; keskkonna ülesseadmine ja vajalike komponentide installimine; andmebaasi struktuuri läbimõtlemine; klassid anmdebaasi loomiseks ja algeline funktsionaalsus neile; esimese vahekokkuvõte vormistamine; käib kõigile ülesannetega pinda
 ## Johannes 
 Stacki valik; projekti idee ja osade välja mõtlemine, plaani koostamine; esialgse projekti ja repo loomine; keskkonna ülesseadmine ja vajalike komponentide installimine; andmebaasi struktuuri läbimõtlemine; esialgsed vaated
 ## Martin 
