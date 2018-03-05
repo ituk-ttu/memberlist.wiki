@@ -15,7 +15,7 @@
 ## Krõõt 
 Projekti idee ja osade välja mõtlemine, plaani koostamine; keskkonna ülesseadmine ja vajalike komponentide installimine; andmebaasi struktuuri läbimõtlemine; andmebaasi ülessedamine; esimese vahekokkuvõte vormistamine; käib kõigile ülesannetega pinda
 ## Johannes 
-Stacki valik; projekti idee ja osade välja mõtlemine, plaani koostamine; esialgse projekti ja repo loomine; keskkonna ülesseadmine ja vajalike komponentide installimine; andmebaasi struktuuri läbimõtlemine; esialgsed vaated
+Stacki valik; projekti idee ja osade välja mõtlemine, plaani koostamine; esialgse projekti ja repo loomine; keskkonna ülesseadmine ja vajalike komponentide installimine; andmebaasi struktuuri läbimõtlemine; kogu olemasolev frontend
 ## Martin 
 Projekti idee ja osade välja mõtlemine, plaani koostamine; keskkonna ülesseadmine ja vajalike komponentide installimine; andmebaasi struktuuri läbimõtlemine; _lean_ põhimõtete sõnastamine wikisse; REST service backend
 # Lühike ülevaade projekti seisust ja tekkinud probleemidest
