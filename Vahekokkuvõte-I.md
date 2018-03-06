@@ -9,6 +9,7 @@
 * Kõikide liikmete nimekirja vaade - Johannes 03.03.2018
 * Nimekirjas nimele klikides suunatakse edasi liikme profiili lehele. - Johannes 03.03.2018
 * Andmebaasi uue liikme lisamine - Martin 05.02.2018
+* Liikme lisamise vaade - Johannes
 # Raport iga liikme tehtud tööde kohta alates aine algusest
 ## Krõõt 
 Projekti idee ja osade välja mõtlemine, plaani koostamine; keskkonna ülesseadmine ja vajalike komponentide installimine; andmebaasi struktuuri läbimõtlemine; andmebaasi ülessedamine; esimese vahekokkuvõte vormistamine; käib kõigile ülesannetega pinda
@@ -17,8 +18,7 @@ Stacki valik; projekti idee ja osade välja mõtlemine, plaani koostamine; esial
 ## Martin 
 Projekti idee ja osade välja mõtlemine, plaani koostamine; keskkonna ülesseadmine ja vajalike komponentide installimine; andmebaasi struktuuri läbimõtlemine; _lean_ põhimõtete sõnastamine wikisse; REST service backend
 # Lühike ülevaade projekti seisust ja tekkinud probleemidest
-Kasutaja näeb organisatsiooni liikmete nimekirja ning saab sealt otsida konkreetset kasutajat nime, email või isikukoodijärgi. Nimekirjas on võimalik liikmele klikides vaadata selle liikme kohta täpsemat infot. Liikme andmeid saab muuta.
-Backendis on tehtud ka liikme andmebaasi lisamine.
+Kasutaja näeb organisatsiooni liikmete nimekirja ning saab sealt otsida konkreetset kasutajat nime, email või isikukoodijärgi. Nimekirjas on võimalik liikmele klikides vaadata selle liikme kohta täpsemat infot. Liikme andmeid saab muuta. Liikme lisamine.
 Kõige keerulisem siiani on olnud aru saada, kust alustada ja hoomata seda, mida mis ajaks valmis saada vaja on. Väga kiiresti oli vaja hakata väga uute asjadega tegelema ja kohanemis- ning tutvumisaega on võrdlemisi vähe. Abi oleks sellest, kui harjutustundide sisu keskenduks rohkem sellele, mis meil projketis juba valmima peaks hakkama, kuna hetekel on vähe kasu näiteks ajaplaneerimise ülesannetest, kui meil plaanid peaksid reaalsuses juba olemas olema ja tegelikkuses oodatakse mingeid valmis projektiosi - harjutustundide sisu tõttu ongi raske hoomata, kuhu maani me tegelikult jõudnud olema peaksime.
 
 
