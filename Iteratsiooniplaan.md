@@ -1,4 +1,3 @@
-# MemberList
 
 Veebikeskkonna arendus koosneb kolmest iteratsioonist, millest igaüks eraldi koosneb omakorda ärianalüüsist, süsteemianalüüsist ning ja sellega seotud tegevustest (testimine jms). Etappe on kohaldatud vastavalt olukorra muutumisele.
 
