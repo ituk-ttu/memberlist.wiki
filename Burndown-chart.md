@@ -1,1 +1,1 @@
-![](https://github.com/ituk-ttu/memberlist/blob/master/H%C3%B5iva.PNG)
+![](https://i.imgur.com/qkj2SrB.png)
