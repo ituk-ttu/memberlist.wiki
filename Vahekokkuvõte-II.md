@@ -26,7 +26,7 @@ tuleb siia
 
 + Autentimine, magic linkga sisse logimine (backend+frontend)
 + vaated?
-+ 
++ pretty much everything really
 
 ## Martin
 
