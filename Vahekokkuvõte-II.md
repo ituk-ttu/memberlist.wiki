@@ -43,6 +43,6 @@ Kasutaja saab vaadata ukseõigusi omavate liikmete nimkirja ning sealt konkreets
 
 ## Probleemid
 
-+ Lombok lakkas vahepeal töötamast, dunno why :D
++ Lombok lakkas vahepeal töötamast, dunno why :D <- plugin oli aegunud
 + Testitega oli vahepeal mingi castimis jama
 + Ei ole jõudnud realiseerida erinevaid vaateid ja tegevusi sõltuvat staatusest
