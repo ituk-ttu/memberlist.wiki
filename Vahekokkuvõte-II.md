@@ -1,0 +1,48 @@
+# II iteratsiooni plaan
+
++ Ruumide ligipääsuõiguste kuvamine, muutmine
++ Sisse logimine, autentimine
++ Erinevad vaated sõltuvalt staatusest
++ Liikmete sorteerimine, filtreerimine jms
++ Liikme profiil täpsema info vaatamiseks
++ Ajalugu
++ Testimine
+
+# Burndown chart
+tuleb siia
+
+# Raport iga liikme tehtud tööde kohta alates teise iteratsiooni algusest
+
+## Krõõt 
+
++ Ülesannete loomine (trello)
++ Vahekokkuvõtte + burndown charti koostamine
++ Muudatuste ajalugu (backend)
++ Uste lisamine (backend)
++ Ukseõiguste lisamine/muutmine/pärimine (backend)
++ 
+
+## Johannes 
+
++ Autentimine, magic linkga sisse logimine (backend+frontend)
++ vaated?
++ 
+
+## Martin
+
++ Automaattestid
++ Käsitsi testmine
++ 
+
+# Lühike ülevaade projekti seisust ja tekkinud probleemidest
+
+## Projektiseis
+
+Kasutaja saab magic linkiga sisse logida ja näha liimete nimekirja. Nimekirjast saab liikuda valitud liikme profiilile ning vaadata tema andmeid, ukseõigusi ja muudatuste ajalugu ning infot redigeerida.
+Kasutaja saab vaadata ukseõigusi omavate liikmete nimkirja ning sealt konkreetsete õiguste järgi inimesi otsida.
+
+## Probleemid
+
++ Lombok lakkas vahepeal töötamast, dunno why :D
++ Testitega oli vahepeal mingi castimis jama
++ Ei ole jõudnud realiseerida erinevaid vaateid ja tegevusi sõltuvat staatusest
