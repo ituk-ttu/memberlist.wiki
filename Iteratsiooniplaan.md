@@ -34,10 +34,12 @@ Veebikeskkonna arendus koosneb kolmest iteratsioonist, millest igaüks eraldi ko
 ### Iteratsioon 3
 
 + Integratsioon Hub-iga
++ Frontend testid
 + Automaatne e-kirjade saatmine
-+ Liikmete staatuse muutmine (aktiivne, vilistlane, lahkunud, juhatus (seotud admin-staatusega Hub-is), volikogu)
++ Tegevused vastavalt staatusele (backend)
 + Veatöötluse paremaks tegemine
 + Põhjalik käsitsi testimine
+
 
 
 
