@@ -47,6 +47,6 @@ Kasutaja saab vaadata ukseõigusi omavate liikmete nimkirja ning sealt konkreets
 + Frontendile pole automaatteste
 + Ei ole jõudnud realiseerida erinevaid vaateid ja tegevusi sõltuvat staatusest
 
-## Retro
+# Retro
 
 soon to be released
