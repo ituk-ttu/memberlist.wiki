@@ -46,6 +46,7 @@ Kasutaja saab vaadata ukseõigusi omavate liikmete nimkirja ning sealt konkreets
 + Lombok lakkas vahepeal töötamast, dunno why :D <- plugin oli aegunud
 + Frontendile pole automaatteste
 + Autentimine võttis kauem aega, kui arvasime
++ Encodinguga on mingi bugi, pole UTF-8 (võibolla Johannese arvuti viga)
 
 # Retro
 
