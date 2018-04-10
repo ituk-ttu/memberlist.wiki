@@ -35,6 +35,7 @@ Veebikeskkonna arendus koosneb kolmest iteratsioonist, millest igaüks eraldi ko
 
 + Integratsioon Hub-iga
 + Frontend testid
++ Lisada ajaloole, kes ja millal muutis
 + Automaatne e-kirjade saatmine
 + Tegevused vastavalt staatusele (backend)
 + Veatöötluse paremaks tegemine
