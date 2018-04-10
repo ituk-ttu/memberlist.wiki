@@ -9,7 +9,7 @@
 + Testimine
 
 # Burndown chart
-tuleb siia
+![](https://i.imgur.com/I6ORzU7.png)
 
 # Raport iga liikme tehtud tööde kohta alates teise iteratsiooni algusest
 
@@ -20,19 +20,19 @@ tuleb siia
 + Muudatuste ajalugu (backend)
 + Uste lisamine (backend)
 + Ukseõiguste lisamine/muutmine/pärimine (backend)
-+ 
+
 
 ## Johannes 
 
 + Autentimine, magic linkga sisse logimine (backend+frontend)
 + Kasutaja profiil, ajaloo kuvamine (front)
-+ pretty much everything really
++ Ukseõiguste kuvamine, uste lisamine (front)
 
 ## Martin
 
-+ Automaattestid
++ Automaattestid (backend)
 + Käsitsi testmine
-+ Ukseõiguste backendi täiendamine, et saaks paremini ajalugu jälgida
++ Ukseõiguste refaktoreerimine, et saaks paremini ajalugu jälgida (backend)
 
 # Lühike ülevaade projekti seisust ja tekkinud probleemidest
 
@@ -44,5 +44,5 @@ Kasutaja saab vaadata ukseõigusi omavate liikmete nimkirja ning sealt konkreets
 ## Probleemid
 
 + Lombok lakkas vahepeal töötamast, dunno why :D <- plugin oli aegunud
-+ Testid ei kata hetrkel piisvalt suurt osa funktsionaalsusest
++ Frontendile pole automaatteste
 + Ei ole jõudnud realiseerida erinevaid vaateid ja tegevusi sõltuvat staatusest
