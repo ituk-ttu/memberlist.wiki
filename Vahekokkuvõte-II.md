@@ -39,7 +39,7 @@
 ## Projektiseis
 
 Kasutaja saab magic linkiga sisse logida ja näha liimete nimekirja. Nimekirjast saab liikuda valitud liikme profiilile ning vaadata tema andmeid, ukseõigusi ja muudatuste ajalugu ning infot redigeerida.
-Kasutaja saab vaadata ukseõigusi omavate liikmete nimekirja ning sealt konkreetsete õiguste järgi inimesi otsida.
+Kasutaja saab vaadata ukseõigusi omavate liikmete nimekirja.
 Kasutaja muutmise loogika frontendis muutus a sellest pole veel uut versiooni.
 
 ## Probleemid
