@@ -25,14 +25,14 @@ tuleb siia
 ## Johannes 
 
 + Autentimine, magic linkga sisse logimine (backend+frontend)
-+ vaated?
++ Kasutaja profiil, ajaloo kuvamine (front)
 + pretty much everything really
 
 ## Martin
 
 + Automaattestid
 + Käsitsi testmine
-+ 
++ Ukseõiguste backendi täiendamine, et saaks paremini ajalugu jälgida
 
 # Lühike ülevaade projekti seisust ja tekkinud probleemidest
 
@@ -44,5 +44,5 @@ Kasutaja saab vaadata ukseõigusi omavate liikmete nimkirja ning sealt konkreets
 ## Probleemid
 
 + Lombok lakkas vahepeal töötamast, dunno why :D <- plugin oli aegunud
-+ Testitega oli vahepeal mingi castimis jama
++ Testid ei kata hetrkel piisvalt suurt osa funktsionaalsusest
 + Ei ole jõudnud realiseerida erinevaid vaateid ja tegevusi sõltuvat staatusest
