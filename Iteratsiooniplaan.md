@@ -13,7 +13,6 @@ Veebikeskkonna arendus koosneb kolmest iteratsioonist, millest igaüks eraldi ko
   + Liikmete list
   + Ühe liikme vaade (nt ajalugu jms)
   + Liikme redigeerimine
-+ Autentimine ([Hub](https://github.com/ituk-ttu/hub)-iga integreerimine)
 + Liikme enda andmete kuvamine
 + Liikmete redigeerimine
 
