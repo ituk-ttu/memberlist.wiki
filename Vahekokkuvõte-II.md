@@ -18,7 +18,6 @@
 + Ülesannete loomine (trello)
 + Vahekokkuvõtte + burndown charti koostamine
 + Muudatuste ajalugu (backend)
-+ Uste lisamine (backend)
 + Ukseõiguste lisamine/muutmine/pärimine (backend)
 
 
