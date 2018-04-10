@@ -11,7 +11,7 @@
 # Burndown chart
 ![](https://imgur.com/ZpDuVJe.png)
 
-# Raport iga liikme tehtud tööde kohta alates teise iteratsiooni algusest
+# Raport iga liikme tehtud töö kohta alates teise iteratsiooni algusest
 
 ## Krõõt 
 
