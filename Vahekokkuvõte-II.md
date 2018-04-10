@@ -9,7 +9,7 @@
 + Testimine
 
 # Burndown chart
-![](https://i.imgur.com/I6ORzU7.png)
+![](https://imgur.com/ZpDuVJe.png)
 
 # Raport iga liikme tehtud tööde kohta alates teise iteratsiooni algusest
 
