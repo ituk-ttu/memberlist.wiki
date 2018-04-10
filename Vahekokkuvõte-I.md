@@ -20,5 +20,13 @@ Projekti idee ja osade välja mõtlemine, plaani koostamine; keskkonna ülessead
 # Lühike ülevaade projekti seisust ja tekkinud probleemidest
 Kasutaja näeb organisatsiooni liikmete nimekirja ning saab sealt otsida konkreetset kasutajat nime, email või isikukoodijärgi. Liikmeid saab lisada andmeid saab muuta. Liikme lisamine.
 Kõige keerulisem siiani on olnud aru saada, kust alustada ja hoomata seda, mida mis ajaks valmis saada vaja on. Väga kiiresti oli vaja hakata väga uute asjadega tegelema ja kohanemis- ning tutvumisaega on võrdlemisi vähe. Abi oleks sellest, kui harjutustundide sisu keskenduks rohkem sellele, mis meil projketis juba valmima peaks hakkama, kuna hetekel on vähe kasu näiteks ajaplaneerimise ülesannetest, kui meil plaanid peaksid reaalsuses juba olemas olema ja tegelikkuses oodatakse mingeid valmis projektiosi - harjutustundide sisu tõttu ongi raske hoomata, kuhu maani me tegelikult jõudnud olema peaksime.
+##I iteratsiooni retro
+- varem võiks alustada
+- teste tuleb kirjutada
+- võiks paar fikseeritud aega olla kus progreme koos
+- probleemidest tuleb kohe teada anda
+- ülesannete jagamine paremini
+- Trellot rohkem täita ja jälgida
+
 
 
