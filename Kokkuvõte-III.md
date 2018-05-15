@@ -2,8 +2,8 @@
 Rakendus on loodud kasutamiseks eelkõige IT-teaduskonna üliõpialskogu juhatuse liikmetele. Seelle eesmärgiks on asendada pragune liikemhaldussüteem, mis põhineb exceli tabelitel. Ülesandeks on hoida infot liikmete ja nende ukseõiguste kohta. Tavaliikemd ise saavad vaadata oma kehtivaid andmeid, kuid muudatusi teha ei saa. Lootus on, et antud rakendus muudab tulevikus juhatuse töö lihtsamaks ja mugavamaks.
 
 # Küsitlus
-## Küsimused
 Viisime läbi küsitluse organisatsiooni liikmete seas. Eriti tahtsime saada sinna siis just juhatuse liikmeid kellele rakendus eelkõige suunatud on. 
++ 9 juhatuse liiget, 7 tavaliiget.
 + Need, kes on varasema süsteemiga kokku puutunud, ütlesid kõik, et see on ebamugav ja kohmaks. Exeliga töötamine on aeglane ning seal vajalikku infot on keeruline leida. Ühtlas toodi välja, et pidada järge muudatuste üle on väga keeruline.
 + MemberList meeldis, oli arusaadav ja mugav.
 + Osad leidsid, et kasutajad võiksid saada ka ise oma andmeid muuta.
