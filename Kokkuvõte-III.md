@@ -24,7 +24,7 @@ Rakendus on loodud kasutamiseks eelkõig IT-teaduskonna üliõpialskogu juhatuse
 + Põhjalik käsitsi testimine
 
 # Burndown chart
-![](https://imgur.com/a/YLdaWaB)
+![](https://imgur.com/gallery/YLdaWaB)
 
 # Diagrammid
 Pildid tulevad
