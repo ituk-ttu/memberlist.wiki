@@ -18,13 +18,11 @@ Rakendus on loodud kasutamiseks eelkõig IT-teaduskonna üliõpialskogu juhatuse
 # III iteratsioon
 + Ukseõiguste lisamine
 + Uste lisamine
-+ Lisada ajaloole, kes ja millal muutis
-+ Tegevused vastavalt staatusele (backend)
-+ Unittestid
++ Lisada ajaloole millal muudeti
 + Põhjalik käsitsi testimine
 
 # Burndown chart
-![](https://imgur.com/gallery/YLdaWaB)
+![](https://i.imgur.com/Su5yUcO.png)
 
 # Diagrammid
 Pildid tulevad
