@@ -35,3 +35,4 @@ Viisime läbi küsitluse organisatsiooni liikmete seas. Eriti tahtsime saada sin
 ![](https://i.imgur.com/l9827Zj.png)
 ![](https://i.imgur.com/XS2bRWK.png)
 ![](https://i.imgur.com/ldvjMtV.png)
+![](https://i.imgur.com/aX2zo3w.png)
