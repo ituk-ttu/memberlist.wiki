@@ -20,7 +20,7 @@ Veebikeskkonna arendus koosneb kolmest iteratsioonist, millest igaüks eraldi ko
 
 ### Iteratsioon 2
 
-+ Ruumide ligipääsuõiguste kuvamine, muutmine
++ Ruumide ligipääsuõiguste kuvamine
 + Sisse logimine, autentimine
 + Erinevad vaated sõltuvalt staatusest
 + Liikmete sorteerimine, filtreerimine jms
@@ -32,7 +32,9 @@ Veebikeskkonna arendus koosneb kolmest iteratsioonist, millest igaüks eraldi ko
 
 ### Iteratsioon 3
 
-+ Frontend testid
++ Ukseõiguste lisamine
++ Ukseõiguste ajalugu
++ Ukesõiguste list
 + Lisada ajaloole, kes ja millal muutis
 + Tegevused vastavalt staatusele (backend)
 + Põhjalik käsitsi testimine
