@@ -25,6 +25,6 @@ Rakendus on loodud kasutamiseks eelkõig IT-teaduskonna üliõpialskogu juhatuse
 ![](https://i.imgur.com/Su5yUcO.png)
 
 # Diagrammid
-![](https://imgur.com/a/5DIixoW)
-![](https://imgur.com/a/bB1FJDS)
+![](https://i.imgur.com/l9827Zj.png)
+![](https://i.imgur.com/XS2bRWK.png)
 ![](https://i.imgur.com/ldvjMtV.png)
